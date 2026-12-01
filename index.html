@@ -1355,9 +1355,9 @@ footer .container {
 const METRICS_DATA = {
   meta: {
     title: "Metrics Report",
-    period: "March–October 2026",
+    period: "March–November 2026",
     subtitle: "LinkedIn, website, and audience performance",
-    lastUpdated: "November 2026"
+    lastUpdated: "December 2026"
   },
 
   months: [
@@ -2312,13 +2312,150 @@ const METRICS_DATA = {
         ]
       },
 
+      highlights: []
+    },
+
+    /* ---------- NOVEMBER 2026 ---------- */
+    {
+      key: "2026-11",
+      label: "November 2026",
+      shortLabel: "Nov",
+
+      linkedin: {
+        impressions:    2301,    // Discovery sheet (11/1\u201311/30)
+        engagements:    59,      // Sum of daily
+        followers:      4354,    // Total on 11/30
+        membersReached: 934,     // Discovery sheet
+        newFollowers:   20,      // Gross (net +15 after 5 unfollows)
+        engagementRate: 2.56,    // 59 / 2,301 \u00d7 100
+
+        daily: [
+          { date: "11/1",  impressions: 35,  engagements: 0,  newFollowers: 0 },
+          { date: "11/2",  impressions: 95,  engagements: 1,  newFollowers: 0 },
+          { date: "11/3",  impressions: 170, engagements: 10, newFollowers: 0 },
+          { date: "11/4",  impressions: 74,  engagements: 1,  newFollowers: 1 },
+          { date: "11/5",  impressions: 72,  engagements: 1,  newFollowers: 0 },
+          { date: "11/6",  impressions: 69,  engagements: 0,  newFollowers: 1 },
+          { date: "11/7",  impressions: 27,  engagements: 0,  newFollowers: 0 },
+          { date: "11/8",  impressions: 29,  engagements: 0,  newFollowers: 0 },
+          { date: "11/9",  impressions: 38,  engagements: 0,  newFollowers: 0 },
+          { date: "11/10", impressions: 382, engagements: 10, newFollowers: 1 },
+          { date: "11/11", impressions: 141, engagements: 5,  newFollowers: 1 },
+          { date: "11/12", impressions: 95,  engagements: 2,  newFollowers: 4 },
+          { date: "11/13", impressions: 61,  engagements: 0,  newFollowers: 1 },
+          { date: "11/14", impressions: 25,  engagements: 0,  newFollowers: 1 },
+          { date: "11/15", impressions: 18,  engagements: 0,  newFollowers: 1 },
+          { date: "11/16", impressions: 20,  engagements: 0,  newFollowers: 2 },
+          { date: "11/17", impressions: 144, engagements: 6,  newFollowers: 2 },
+          { date: "11/18", impressions: 49,  engagements: 3,  newFollowers: 1 },
+          { date: "11/19", impressions: 111, engagements: 2,  newFollowers: 0 },
+          { date: "11/20", impressions: 86,  engagements: 2,  newFollowers: 0 },
+          { date: "11/21", impressions: 26,  engagements: 1,  newFollowers: 0 },
+          { date: "11/22", impressions: 34,  engagements: 1,  newFollowers: 1 },
+          { date: "11/23", impressions: 50,  engagements: 0,  newFollowers: 0 },
+          { date: "11/24", impressions: 143, engagements: 5,  newFollowers: 0 },
+          { date: "11/25", impressions: 110, engagements: 3,  newFollowers: 0 },
+          { date: "11/26", impressions: 71,  engagements: 4,  newFollowers: 2 },
+          { date: "11/27", impressions: 33,  engagements: 2,  newFollowers: 0 },
+          { date: "11/28", impressions: 17,  engagements: 0,  newFollowers: 0 },
+          { date: "11/29", impressions: 28,  engagements: 0,  newFollowers: 0 },
+          { date: "11/30", impressions: 48,  engagements: 0,  newFollowers: 1 }
+        ],
+
+        // Top 3 by engagement among posts published in November.
+        topPosts: [
+          { title: "The Frequency of Layoffs Seems to Be Increasing\u2026", date: "11/10", engagements: 16, impressions: 764 },
+          { title: "More Than Half of Employers That Cut Jobs\u2026",       date: "11/24", engagements: 14, impressions: 354 },
+          { title: "The Haudenosaunee Confederacy Weighs Each\u2026",      date: "11/3",  engagements: 8,  impressions: 289 }
+        ]
+      },
+
+      // November Trust Matters edition. Published on LinkedIn 11/19.
+      // Numbers from the single-post Newsletter view.
+      newsletter: {
+        editionTitle:  "The Work That Outlasts Us",
+        articleViews:  272,
+        impressions:   170,
+        engagements:   6,        // 4 reactions + 1 comment + 1 repost
+        emailSends:    584,
+        emailOpenRate: 32
+      },
+
+      website: {
+        visits:         484,     // Squarespace Traffic (Nov)
+        uniqueVisitors: 479,     // Squarespace Traffic (Nov)
+        pageViews:      557,     // Squarespace Engagement (Nov)
+        bounceRate:     91.94,
+        avgTimeSeconds: 62,      // Site-wide average (same as Oct; "Your Page Averages")
+
+        // Top sources from Squarespace Traffic view (Nov).
+        // TOR_EMAIL bucketed as email (Trust Matters email traffic), Others as referral.
+        trafficSources: {
+          direct:   448,
+          search:   29,    // Google 26 + Bing 3
+          social:   0,
+          email:    5,     // TOR_EMAIL
+          referral: 2      // Others
+        },
+
+        topPages: [
+          { name: "Blog & Videos", views: 192 },
+          { name: "Home",          views: 109 },
+          { name: "About",         views: 26  },
+          { name: "Coaching",      views: 23  },
+          { name: "Connect",       views: 19  }
+        ],
+
+        // Top pages by time on page in November (filtered to \u22653 views so single-viewer
+        // flukes don't dominate; "Why Self-Awareness Isn't Enough" had 16:00 on 1 view).
+        timeOnPage: [
+          { page: "What Gen Z Wants From the People Who Lead Them", seconds: 162 }, // 2:42 (15 views)
+          { page: "What Avoided Conversations Are Really Costing You", seconds: 60 },  // 1:00 (4 views)
+          { page: "About",                                           seconds: 48 },  // 0:48 (26 views)
+          { page: "Home",                                            seconds: 33 },  // 0:33 (109 views)
+          { page: "Coaching",                                        seconds: 8  }   // 0:08 (23 views)
+        ]
+      },
+
+      // LinkedIn audience demographics from Creator export (Nov 1\u201330).
+      audience: {
+        industry: [
+          { name: "Business Consulting and Services",   percentage: 17 },
+          { name: "Human Resources Services",           percentage: 8  },
+          { name: "Professional Training and Coaching", percentage: 5  },
+          { name: "Higher Education",                   percentage: 4  },
+          { name: "IT Services and IT Consulting",      percentage: 4  }
+        ],
+        seniority: [
+          { name: "Senior",   percentage: 32 },
+          { name: "Director", percentage: 15 },
+          { name: "CXO",      percentage: 12 },
+          { name: "VP",       percentage: 10 },
+          { name: "Entry",    percentage: 8  }
+        ],
+        companySize: [
+          { name: "10,001+ employees",         percentage: 17 },
+          { name: "2\u201310 employees",       percentage: 15 },
+          { name: "11\u201350 employees",      percentage: 12 },
+          { name: "51\u2013200 employees",     percentage: 11 },
+          { name: "1,001\u20135,000 employees", percentage: 11 }
+        ],
+        jobTitle: [
+          { name: "Founder",                 percentage: 6 },
+          { name: "Chief Executive Officer", percentage: 3 },
+          { name: "Co-Founder",              percentage: 2 },
+          { name: "President",               percentage: 2 },
+          { name: "Managing Director",       percentage: 2 }
+        ]
+      },
+
       highlights: [
-        "LinkedIn impressions 2,733 (up 42% from September's 1,925), reaching 1,284 members (up 69% from 760). Engagements 60 (up 28% from 47). Engagement rate 2.20%, slightly down from 2.44%.",
-        "Website visits 440 (up 32% from September's 333), unique visitors 431 (up 35%), pageviews 501 (up 57% from 319). Bounce rate improved to 89.71%; site-wide avg time 1:02.",
-        "October Trust Matters edition ('After the Employee Survey') had 434 impressions, 291 article views, 19 engagements, and a 33% open rate on 578 email sends via LinkedIn.",
-        "Top post of the month: 10/22 'It's Q4, Arguably the Busiest Time of Year\u2026' \u2014 20 engagements, the newsletter article. The 10/15 '77% of Employees Say They Intend to Stay\u2026' post drew the most impressions at 656.",
-        "'Overconfidence and Underconfidence Both Create Blind Spots' held attention longest at 7:34 avg time; 'The Retention Illusion' at 3:34; 'What Avoided Conversations Are Really Costing You' at 3:07.",
-        "26 new followers in October (net +16 after unfollows); total 4,339."
+        "LinkedIn impressions 2,301 (down 16% from October's 2,733), reaching 934 members (down 27% from 1,284). Engagements 59 (down slightly from 60). Engagement rate 2.56%, up from 2.20%.",
+        "Website visits 484 (up 10% from October's 440), unique visitors 479 (up 11%), pageviews 557 (up 11% from 501). Bounce rate ticked up to 91.94%.",
+        "November Trust Matters edition ('The Work That Outlasts Us') had 170 impressions, 272 article views, 6 engagements, and a 32% open rate on 584 email sends via LinkedIn.",
+        "Top post of the month: 11/10 'The Frequency of Layoffs Seems to Be Increasing\u2026' \u2014 764 impressions, 16 engagements. Followed by the 11/24 'More Than Half of Employers That Cut Jobs\u2026' at 14 engagements.",
+        "'What Gen Z Wants From the People Who Lead Them' held attention longest among pages with real traffic at 2:42 (15 views); 'What Avoided Conversations Are Really Costing You' at 1:00.",
+        "20 new followers in November (net +15 after unfollows); total 4,354."
       ]
     }
   ]
